@@ -1,0 +1,10 @@
+# Сборка .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# Файлы истории, создаваемые приложением
+calculator_history.txt
